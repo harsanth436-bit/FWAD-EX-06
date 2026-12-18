@@ -193,6 +193,8 @@ PROGRAM :
 </html>
 ```
 OUTPUT:
+
+
 <img width="555" height="583" alt="Screenshot 2026-12-18 120753" src="https://github.com/user-attachments/assets/2915cc06-5154-4d5d-aabf-1a4cb472dd4c" />
 
 RESULT:
